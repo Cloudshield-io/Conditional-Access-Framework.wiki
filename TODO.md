@@ -1,1 +1,6 @@
-- [x] Add policy
+- [x] Test af passkey registering via TAP - With Register Security Info policy allowing TAP
+- [] Medium risk-based policies
+- [] Rename groups
+- [] Update exclusions for CA policies
+- [] Define policy order based on persona & category
+- [] Define policy order based on persona & category
