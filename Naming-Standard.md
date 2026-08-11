@@ -1,5 +1,3 @@
-# Naming
-
 Names are built so Entra, Git, and the importer stay aligned.
 
 ## Conditional Access policies
