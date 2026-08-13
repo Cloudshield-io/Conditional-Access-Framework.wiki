@@ -13,10 +13,10 @@ flowchart LR
 
 | Name | What it is | Typical use |
 |------|------------|-------------|
-| `ALLOWED COUNTRIES - SERVICE ACCOUNTS` | Country allow-list for automation | Service-account location pin (CA301) |
-| `ALLOWED NETWORKS - SERVICE ACCOUNTS` | Trusted network list for automation | Service-account location pin (CA301) |
-| `HIGH RISK COUNTRIES` | High-risk country list | High-risk country block (CA011) |
-| `All Compliant Network locations` | Tenant compliant networks | Agent network requirement (CA404) |
+| `ALLOWED COUNTRIES - SERVICE ACCOUNTS` | Country allow-list for automation | Service-account location pin (CA530) |
+| `ALLOWED NETWORKS - SERVICE ACCOUNTS` | Trusted network list for automation | Service-account location pin (CA530) |
+| `HIGH RISK COUNTRIES` | High-risk country list | High-risk country block (CA034) |
+| `All Compliant Network locations` | Tenant compliant networks | Agent network requirement (CA604) |
 
 JSON: [`Config/NamedLocations/`](https://github.com/Cloudshield-io/Conditional-Access-Framework/tree/main/Config/NamedLocations).
 
@@ -24,14 +24,14 @@ JSON: [`Config/NamedLocations/`](https://github.com/Cloudshield-io/Conditional-A
 
 Location policies typically either:
 
-1. **Include** a named list (block only those countries — e.g. CA011 + `HIGH RISK COUNTRIES`), or  
+1. **Include** a named list (block only those countries — e.g. CA034 + `HIGH RISK COUNTRIES`), or  
 2. Include **All** locations and **exclude** the trusted allow-list / compliant network (sign-ins from the allow-list pass; others are blocked)
 
 ## Customize per customer
 
 - Set country codes to where people and automation actually work  
 - Keep service-account country and network lists separate when automation must be tighter than users  
-- For CA404, configure Global Secure Access / compliant networks so the compliant-network location is meaningful  
+- For CA604, configure Global Secure Access / compliant networks so the compliant-network location is meaningful  
 
 Keep display names stable — import remapping relies on them via [`MigrationTable.json`](https://github.com/Cloudshield-io/Conditional-Access-Framework/blob/main/Config/MigrationTable.json).
 

@@ -33,9 +33,9 @@ Policy names include `L1` … `L5` so you can filter in Entra and Git.
 | `L2` | Level 2 |
 | `L3` | Level 3 |
 | `L4` | Level 4 |
-| `L5` | Level 5 (live in Config — e.g. CA201, CA204) |
+| `L5` | Level 5 (live in Config — e.g. CA330, CA331) |
 
-**Agents** (CA400–404) have no `L#` tag. Treat them as a parallel track once agent workloads exist — usually after Level 2 or 3.
+**Agents** (CA600–604) have no `L#` tag. Treat them as a parallel track once agent workloads exist — usually after Level 2 or 3.
 
 Full list: [Policies](Policies).
 

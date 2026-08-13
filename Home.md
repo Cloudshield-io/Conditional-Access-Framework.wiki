@@ -5,7 +5,7 @@ Microsoft Entra Conditional Access as code. Policies, groups, and named location
 The baseline is organized by **personas** (who a policy protects) and **levels** (recommended rollout order). Source of truth for policy files: [`Config/ConditionalAccess/`](https://github.com/Cloudshield-io/Conditional-Access-Framework/tree/main/Config/ConditionalAccess) (42 policies).
 
 > [!IMPORTANT]
-> Add emergency access accounts to **`SGU - CSB - CA500-BreakGlassAccounts`** before enabling policies.
+> Add emergency access accounts to **`SGU - CSB - CA400-BreakGlassAccounts`** before enabling policies.
 
 ## Wiki pages
 

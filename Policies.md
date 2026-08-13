@@ -20,62 +20,62 @@ Browse by [level](#by-level) or by [persona](#by-persona). Intent lines are shor
 | ID | Persona | Intent |
 |----|---------|--------|
 | CA000 | Global | MFA for all users (catch-all) |
-| CA002 | Global | Block legacy authentication |
-| CA003 | Global | MFA when registering or joining a device |
-| CA008 | Global | MFA when registering security info |
-| CA200 | Guests | MFA for guests / external users |
-| CA500 | Break glass | Require break-glass authentication strength |
-| CA501 | Break glass | Sign-in frequency for break-glass |
-| CA502 | Break glass | Never persistent browser for break-glass |
+| CA030 | Global | Block legacy authentication |
+| CA050 | Global | MFA when registering or joining a device |
+| CA001 | Global | MFA when registering security info |
+| CA300 | Guests | MFA for guests / external users |
+| CA400 | Break glass | Require break-glass authentication strength |
+| CA420 | Break glass | Sign-in frequency for break-glass |
+| CA421 | Break glass | Never persistent browser for break-glass |
 
 ### Level 2 — Strengthen, low employee impact
 
 | ID | Persona | Intent |
 |----|---------|--------|
-| CA004 | Global | Block authentication transfer |
-| CA005 | Global | Block device code flow |
-| CA010 | Global | High user risk → risk remediation |
-| CA015 | Global | Block unknown / unwanted platforms |
-| CA022 | Global | MFA for Microsoft admin portals |
-| CA107 | Global | Block high sign-in risk |
-| CA101 | Admins | Phishing-resistant MFA for admins |
-| CA102 | Admins | Sign-in frequency (admins) |
-| CA103 | Admins | Never persistent browser (admins) |
-| CA105 | Admins | Phishing-resistant MFA or TAP when registering security info |
-| CA202 | Guests | Sign-in frequency (guests) |
-| CA203 | Guests | Never persistent browser (guests) |
-| CA206 | Guests | Block high user risk (guests) |
-| CA300 | Service accounts | MFA for service accounts group |
-| CA301 | Service accounts | Block service accounts outside trusted locations |
-| CA302 | Service accounts | Continuous Access Evaluation for service accounts |
+| CA031 | Global | Block authentication transfer |
+| CA032 | Global | Block device code flow |
+| CA002 | Global | High user risk → risk remediation |
+| CA033 | Global | Block unknown / unwanted platforms |
+| CA004 | Global | MFA for Microsoft admin portals |
+| CA003 | Global | Block high sign-in risk |
+| CA100 | Admins | Phishing-resistant MFA for admins |
+| CA120 | Admins | Sign-in frequency (admins) |
+| CA121 | Admins | Never persistent browser (admins) |
+| CA101 | Admins | Phishing-resistant MFA or TAP when registering security info |
+| CA320 | Guests | Sign-in frequency (guests) |
+| CA321 | Guests | Never persistent browser (guests) |
+| CA301 | Guests | Block high user risk (guests) |
+| CA500 | Service accounts | MFA for service accounts group |
+| CA530 | Service accounts | Block service accounts outside trusted locations |
+| CA520 | Service accounts | Continuous Access Evaluation for service accounts |
 
 ### Level 3 — Users and devices
 
 | ID | Persona | Intent |
 |----|---------|--------|
-| CA006 | Global | App-enforced restrictions for unmanaged browser Office 365 |
-| CA013 | Global | Sign-in frequency on unmanaged devices |
-| CA014 | Global | Never persistent browser on unmanaged devices |
-| CA601 | Users | Require compliant Windows devices |
-| CA602 | Users | Require compliant macOS devices |
-| CA603 | Users | Require compliant Android devices |
-| CA604 | Users | Require compliant iOS devices |
-| CA605 | Users | App protection for unmanaged iOS |
-| CA606 | Users | App protection for unmanaged Android |
+| CA060 | Global | App-enforced restrictions for unmanaged browser Office 365 |
+| CA020 | Global | Sign-in frequency on unmanaged devices |
+| CA021 | Global | Never persistent browser on unmanaged devices |
+| CA250 | Users | Require compliant Windows devices |
+| CA251 | Users | Require compliant macOS devices |
+| CA252 | Users | Require compliant Android devices |
+| CA253 | Users | Require compliant iOS devices |
+| CA260 | Users | App protection for unmanaged Android |
+| CA261 | Users | App protection for unmanaged iOS |
 
 ### Level 4 — Security over convenience
 
 | ID | Persona | Intent |
 |----|---------|--------|
-| CA011 | Global | Block high-risk countries |
-| CA106 | Admins | Disable auth resilience defaults for admins |
+| CA034 | Global | Block high-risk countries |
+| CA122 | Admins | Disable auth resilience defaults for admins |
 
 ### Level 5 — Maximum foundation
 
 | ID | Persona | Intent |
 |----|---------|--------|
-| CA201 | Guests | Block guests from non-guest apps |
-| CA204 | Guests | Block guests from Microsoft admin portals |
+| CA330 | Guests | Block guests from non-guest apps |
+| CA331 | Guests | Block guests from Microsoft admin portals |
 
 ### Agents track (no L# tag)
 
@@ -83,11 +83,11 @@ Enable when you use agent identities / agent users — typically after Level 2 o
 
 | ID | Persona | Intent |
 |----|---------|--------|
-| CA400 | Agents | Block high-risk agent identities |
-| CA401 | Agents | Deny-by-default agent identity → agent resources |
-| CA402 | Agents | Compliant device for agent users |
-| CA403 | Agents | Block risky agent users |
-| CA404 | Agents | Require compliant network for agent users |
+| CA600 | Agents | Block high-risk agent identities |
+| CA601 | Agents | Deny-by-default agent identity → agent resources |
+| CA602 | Agents | Compliant device for agent users |
+| CA603 | Agents | Block risky agent users |
+| CA604 | Agents | Require compliant network for agent users |
 
 ---
 
@@ -95,31 +95,31 @@ Enable when you use agent identities / agent users — typically after Level 2 o
 
 ### 000 Global
 
-CA000, CA002, CA003, CA004, CA005, CA006, CA008, CA010, CA011, CA013, CA014, CA015, CA022, CA107
+CA000, CA001, CA002, CA003, CA004, CA020, CA021, CA030, CA031, CA032, CA033, CA034, CA050, CA060
 
 ### 100 Admins
 
-CA101, CA102, CA103, CA105, CA106
+CA100, CA101, CA120, CA121, CA122
 
-### 200 Guests
+### 200 Users
 
-CA200, CA201, CA202, CA203, CA204, CA206
+CA250, CA251, CA252, CA253, CA260, CA261
 
-### 300 Service accounts
+### 300 Guests
 
-CA300, CA301, CA302
+CA300, CA301, CA320, CA321, CA330, CA331
 
-### 400 Agents
+### 400 Break glass
 
-CA400, CA401, CA402, CA403, CA404
+CA400, CA420, CA421
 
-### 500 Break glass
+### 500 Service accounts
 
-CA500, CA501, CA502
+CA500, CA520, CA530
 
-### 600 Users
+### 600 Agents
 
-CA601, CA602, CA603, CA604, CA605, CA606
+CA600, CA601, CA602, CA603, CA604
 
 ---
 
