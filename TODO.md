@@ -1,7 +1,9 @@
 - [x] Test af passkey registering via TAP - With Register Security Info policy allowing TAP
-- [] Medium risk-based policies
-- [] Rename groups
+- [] Medium risk-based policies - PHA
+ - []
+- [x] Rename groups
 - [x] Update exclusions Users for CA policies
 - [x] Define policy order based on persona & policy type category
-- [] Verify exclusions for all CA polcies
-- [] Passkey requirement blocks signin in many cases, eg. Virtual Servers, How do we fix / account for this
+- [] Verify exclusions for all CA polcies - MLD
+- [] Passkey requirement blocks signin in many cases, eg. Virtual Servers, How do we fix / account for this - PHA
+- [] 
