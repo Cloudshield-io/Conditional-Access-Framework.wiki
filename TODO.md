@@ -2,6 +2,6 @@
 - [] Medium risk-based policies
 - [] Rename groups
 - [x] Update exclusions Users for CA policies
-- [] Define policy order based on persona & policy type category
+- [x] Define policy order based on persona & policy type category
 - [] Verify exclusions for all CA polcies
 - [] Passkey requirement blocks signin in many cases, eg. Virtual Servers, How do we fix / account for this
