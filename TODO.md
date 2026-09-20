@@ -4,6 +4,7 @@
 - [x] Update exclusions Users for CA policies
 - [x] Define policy order based on persona & policy type category
 - [] Passkey requirement blocks signin in many cases, eg. Virtual Servers, How do we fix / account for this - PHA
+- [] Block / catch all rule
 - [] GSA - PHA/MLD
 - [] CAE - PHA/MLD
 - [] Agents - PHA
