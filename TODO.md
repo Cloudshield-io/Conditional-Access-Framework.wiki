@@ -4,13 +4,13 @@
 - [x] Update exclusions Users for CA policies
 - [x] Define policy order based on persona & policy type category
 - [] Passkey requirement blocks signin in many cases, eg. Virtual Servers, How do we fix / account for this - PHA
-- [] Block / catch all rule
-- [] GSA - PHA/MLD
 - [] CAE - PHA/MLD
-- [] Agents - PHA
-- [] Workload Identities - PHA/MLD
-- [] PAW - PHA/MLD
 - [] Verify exclusions for all CA polcies - MLD
+- [] Block / catch all rule
+- [] GSA - PHA/MLD - Catalog policies
+- [] Agents - PHA - Catalog policies
+- [] Workload Identities - PHA/MLD - Catalog policies
+- [] PAW - PHA/MLD - Catalog policies
 - [] Test as final task - PHA/MLD
 - [] - Architecture - Visual diagrams - MLD - PHA review
 - [] - Docs - MLD - PHA review
