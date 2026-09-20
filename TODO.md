@@ -3,8 +3,8 @@
 - [x] Rename groups
 - [x] Update exclusions Users for CA policies
 - [x] Define policy order based on persona & policy type category
+- [x] CAE - PHA/MLD
 - [] Passkey requirement blocks signin in many cases, eg. Virtual Servers, How do we fix / account for this - PHA
-- [] CAE - PHA/MLD
 - [] Verify exclusions for all CA polcies - MLD
 - [] Block / catch all rule
 - [] GSA - PHA/MLD - Catalog policies
